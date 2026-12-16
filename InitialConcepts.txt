@@ -1,0 +1,158 @@
+O Objetivo da programação orientada a objetos é representar elementos
+do mundo real em sistema computacionais.
+
+Esses elementos são os nossos objetos, que veremos mais a frente.
+
+---------------------------------------------------------------------
+
+"A necessidade é a mãe da invenção"
+                                    - Platão
+
+"É preciso ter o caos dentro de si para dar à luz a uma 
+ estrela dançante."
+                                    - Nietzsche
+
+---------------------------------------------------------------------
+
+DE ONDE VEIO A LINGUAM ORIENTADA A OBJETOS ?
+
+Contexto Historico: 
+
+1950 - Linguagens de Baixo Nivel
+
+    Linguagem mais proximas a linguagem de maquina
+
+        - Assembly: Linguagem mais proxima a linguagem de maquina e 
+        sistemas microprocessados
+
+1955 - Linguagens Lineares: 
+
+    Linguagem de alto nivel, textos que são compreendidos pelo 
+    computador
+
+    - Fortram, Cobol, C, Basic. 
+        caracteristicas: uso de  estruturas de desvio forçado (GOTO)
+    
+1960 - Linguagem Estruturadas
+    Conceito de Linguagens Estruturadas criada por Edsger Wybe Dijkstra
+    eliminação da utilização de GOTO, criação de algoritimos de repeti-
+    ção e rotinas (funções/métodos)
+
+    Edsger Wybe Dijkstra é mais conhecido por resolver o problema do 
+    caminho mais curto em grafos com pesos não negativos por meio do 
+    Algoritmo de Dijkstra (criado em 1956 e publicado em 1959).
+
+    - Algorithmic Language - ALGOL: linguagem criada por Dijkstra 
+    linguagem formal criada para descrever, estruturar e executar 
+    algoritmos de forma clara e precisa.
+
+
+"Dijkstra diz que os devem rodar o código de forma diferente do qual os
+códigos rodavam na época, então é feita a primeira citção a objetos, 
+descrita por Dijkstra como um elemento composto de outro que é composto
+de outra, e que quando entendemos a coisa de maneira atomica, entenderemos
+muito melhor a programação."
+
+1965 - Linguagens Modulares
+    Os códigos já não são mais criados em um bloco unico (porém ainda 
+    não é POO), não é mais contruido de cima para baixo (cascata)
+    e sim é dividido em varios pequenos módulos, facilitando assim a 
+    manutenção dos sistemas (um bloco maior, chamando blocos menores).
+
+1970 - Linguagens Orientadas a Objetos
+    Kristen Nygaard - Criador da linguagem SIMULA com base no ALGOL-60,
+    visando criar simulações reais porem dentro do computador. Foi quem
+    cunhou o termo objetos, permitindo tratar os dados e funções de 
+    maneiras isoladas, de modo que os trechos de códigos se comunicasem
+    entre si. O mesmo que aconteceu com o C que originou o C++ porém 
+    muito antes. 
+
+    Alan Curtis Kay - Matematico, Biologo e Musico de Jazz profissional,
+    criador do conceito de laptop atraves do projeto Dynabook. Criador
+    da linguem Smalltalk também orientada a objetos assim como Kristen
+    Nygaard, porém criou os mais conceitos que compoem a orientação a 
+    objetos, como classes, objetos, herança, polimorfismo, abstração,
+    entre outros. Participou da criação da interface grafica dentro da 
+    Xerox, o que possibilitou posteriormente a criação dos Sistemas
+    Operacionais.
+
+---------------------------------------------------------------------
+
+OOAD - Object Oriented Analysis and Design (Analise e Design de Sistemas
+Orientados a Objetos)
+
+    Criação do UML - Unified Modeling Language: conjuto de regras e 
+    diagramas que permite idealizar como construir um sistema Orientado
+    a objetos.
+
+---------------------------------------------------------------------
+
+Grandes vantagens da programação orientada a objetos:
+
+    Confiavel - o isolamento entre as partes gera algo mais seguro, sendo
+    assim a alteração de uma das partes, não altera nenhuma outra.
+
+    Oportuno - ao dividir tudo em partes, cada uma delas pode ser 
+    desenvolvida em paralelo.
+
+    Manutenível - atualizar é mais fácil. Uma pequena alteração varios
+    beneficiar todas as outras partes, ou seja, uma melhoria em uma das
+    partes vai melhorar o código como um todo.
+
+    Extensivel - um sistema não deve ser estático, tudo deve mudar 
+    para crescer e permanecer util, evolução constante do sistema através
+    do tempo. Extensão da capacidade de utilização do sistema, 
+    acrescentando novas funcionalidades.
+
+    Reutilizavel - objetos que foram criados para um sistema podem ser 
+    reaproveitados em outros sistemas. 
+
+    Natural - mais facil de entender. Maior atenção às funcionalidades
+    do que aos detalhes da implementação.
+
+Um grande exemplo real de orientação a objetos é a Montagem de 
+Automoveis ou a Receita de Bolos.
+
+---------------------------------------------------------------------
+
+CONCEITOS
+
+    Classe: é a forma a ser seguida em um sistema, sempre que for 
+    necessario criar elemtos que seguem padrões iguais.
+    - exemplo: uma forma de bolo.
+
+    Atributos: caracteristicas da classe. 
+    - exemplo: massa do bolo, sabor, cobertura, peso...
+
+    Métodos: ação -> tudo que se pode fazer com os elementos e com a 
+    classe. 
+    - exemplo: assar_o_bolo(), confeitar(), comer()... 
+
+    Instância: seguir o padrão que foi definido na classe para criar um
+    objeto. Seguir sempre o mesmo formato. "UM OBJETO É UMA INSTÂNCIA 
+    DE UMA CLASSE".
+    - exemplo: replicar o formato do bolo para novos bolos, usar a mesma 
+    forma para fazer vários bolos.
+
+    Objeto: é algo material ou abstrato que é feita a partir de um 
+    modelo (classe) e pode ser descrita por suas caracteristicas 
+    (atributos), comportamentos (métodos) e estado (valores dos 
+    atributos através do tempo) atual.
+    - exemplo: é o bolo em si, pronto, já terminado, feito a partir da 
+    forma (classe).
+
+    Estado: atribuição de valor aos atributos e que pode mudar através 
+    do tempo.
+    - exemplo: massa_bolo = Baunilha, sabor = Baunilha, cobertura = 
+    chocolate, peso = 1kg...
+
+    Objetos Abstratos: São elementos que não possuem existência física 
+    ou material, mas que representam conceitos, situações ou acontecimentos
+    do mundo real dentro de um sistema computacional.
+    Mesmo não sendo algo que podemos tocar ou visualizar fisicamente, 
+    eles possuem características (atributos), comportamentos (métodos) 
+    e estados, assim como os objetos concretos.
+    - exemplo: uma consulta marcada no médico: você não pode pegar uma
+    consulta marcada com o médico, porém ela existe e caracteristicas 
+    (atributos) e ações (métodos) podem ser associados à ela. 
+
